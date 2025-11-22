@@ -1,0 +1,20 @@
+@import "tailwindcss";
+@plugin "tailwindcss-animate";
+@import "tw-animate-css";
+
+/* Design System */
+@import "./styles/theme.css";
+@import "./styles/light.css";
+@import "./styles/dark.css";
+
+/* Base */
+@import "./styles/base.css";
+@import "./styles/typography.css";
+
+/* Layout + Utils */
+@import "./styles/layout.css";
+@import "./styles/screens.css";
+@import "./styles/utilities.css";
+
+/* Components */
+@import "./styles/components.css";

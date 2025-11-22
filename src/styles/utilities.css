@@ -1,0 +1,13 @@
+@layer utilities {
+  .center {
+    @apply flex items-center justify-center;
+  }
+
+  .full {
+    @apply h-full w-full;
+  }
+
+  .shadow-custom {
+    box-shadow: var(--shadow-md);
+  }
+}

@@ -1,0 +1,31 @@
+/* @layer base {
+  @font-face {
+    font-family: "Inter";
+    src: url("/fonts/Inter.woff2") format("woff2");
+    font-display: swap;
+  }
+
+  html {
+    font-family: "Inter", sans-serif;
+    color: var(--color-foreground);
+  }
+}
+
+@theme {
+  --font-sans: "Inter", sans-serif;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 1.875rem;
+  --text-4xl: 2.25rem;
+} */
+
+@layer base {
+  html {
+    font-family: "Inter", sans-serif;
+  }
+}
